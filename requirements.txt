@@ -1,0 +1,29 @@
+# PDF parsing
+pypdf>=4.0.0,<6.0.0
+pdfplumber>=0.10.0,<1.0.0
+
+# Data / Excel
+pandas>=2.0.0,<3.0.0
+openpyxl>=3.1.0,<4.0.0
+
+# Numerics
+numpy>=1.26.0,<2.0.0
+
+# Embeddings (runs locally, no API key)
+sentence-transformers>=2.7.0,<4.0.0
+
+# Vector store (pure FAISS, no internet)
+faiss-cpu>=1.7.4,<2.0.0
+
+# ML utilities for similarity + clustering
+scikit-learn>=1.4.0,<2.0.0
+
+# UI
+streamlit>=1.35.0,<2.0.0
+
+# Env
+python-dotenv>=1.0.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
+
